@@ -1,0 +1,28 @@
+[
+    {
+        "name": "Cheesecake",
+       "price": 4, 
+       "desc": "Creamy baked cheesecake with berries"
+      },
+      {
+        "name": "Muffins",
+        "price": 3, 
+        "desc": "Soft chocolate chip muffins"
+      },
+      {
+       "name": "Croissants",
+       "price": 3, 
+       "desc": "Buttery French croissants"
+      },
+      {
+    "name": "Brownie",
+    "price": 3.5,
+    "desc": "Rich chocolate brownie with a fudgy center"
+},
+{
+    "name": "Apple Pie",
+    "price": 4.5,
+    "desc": "Classic apple pie with cinnamon and flaky crust"
+}
+      
+]

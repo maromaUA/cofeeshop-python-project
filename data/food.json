@@ -1,0 +1,27 @@
+[ 
+    {
+        "name": "Cheeseburger",
+        "desc": "Freshly made sandwich with veggies and cheese",
+        "price": 7.0
+      },
+      {
+        "name": "Pasta",
+        "desc": "Italian pasta with rich tomato sauce",
+        "price": 5.5
+      },
+      {
+        "name": "Salad",
+        "desc": "Healthy green salad with dressing",
+        "price": 2.5
+      },
+      {
+    "name": "Grilled Chicken",
+    "desc": "Juicy grilled chicken breast with herbs",
+    "price": 8.0
+},
+{
+    "name": "Veggie Wrap",
+    "desc": "Whole wheat wrap with fresh vegetables and hummus",
+    "price": 4.5
+}
+]

@@ -1,0 +1,34 @@
+[
+    {
+        "name": "The Alchemist",
+        "price": 10,
+        "desc": "Paulo Coelho's inspirational novel"
+    },
+    {
+        "name": "1984",
+        "price": 12,
+        "desc": "George Orwell\u2019s dystopian classic"
+    },
+    {
+        "name": "Harry Potter",
+        "price": 15,
+        "desc": "Magical fantasy novel by J.K. Rowling"
+    },
+    {
+        "name": "Atomic Habits",
+        "price": 14,
+        "desc": "James Clear\u2019s guide to building good habits"
+    },
+    {
+        "name": "To Kill a Mockingbird",
+        "price": 11,
+        "desc": "Harper Lee’s timeless story about justice and morality"
+    },
+    {
+        "name": "The Great Gatsby",
+        "price": 13,
+        "desc": "F. Scott Fitzgerald’s tale of love and the American Dream"
+    }
+  
+    
+]

@@ -1,0 +1,27 @@
+[{
+    "name": "Cofee",
+    "price": 3, 
+    "desc": "Hot brewed coffee"
+  },
+  {
+    "name": "Tea",
+    "price": 2, 
+    "desc": "Refreshing green tea"
+  
+  },
+  {
+    "name": "Juice",
+    "price": 4, 
+    "desc": "Fresh fruit juice"
+  },
+  {
+    "name": "Hot Chocolate",
+    "price": 4,
+    "desc": "Rich and creamy hot chocolate topped with whipped cream"
+  },
+  {
+    "name": "Iced Latte",
+    "price": 5,
+    "desc": "Chilled espresso with milk and ice"
+  }
+]

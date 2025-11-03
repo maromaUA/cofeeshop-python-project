@@ -1,0 +1,37 @@
+2025-09-09 14:13:27,241 - INFO - Customer John registered successfully!
+2025-09-09 14:15:21,599 - INFO - Program exited.
+2025-09-09 14:15:55,986 - INFO - Customer John registered successfully!
+2025-09-09 14:16:19,367 - INFO - Customer John logged in!
+2025-09-09 14:16:21,145 - DEBUG - John selected menu option: 1
+2025-09-09 14:16:22,215 - INFO - John ordered Pasta from Food
+2025-09-09 14:16:49,500 - DEBUG - John selected menu option: 2
+2025-09-09 14:16:50,921 - INFO - John ordered Coffee from Beverages
+2025-09-09 14:17:21,395 - DEBUG - John selected menu option: 5
+2025-09-09 14:17:21,397 - INFO - John logged out.
+2025-09-09 14:17:23,030 - ERROR - Invalid option on front page!
+2025-09-09 14:19:30,899 - INFO - Customer John logged in!
+2025-09-09 14:19:32,198 - DEBUG - John selected menu option: 1
+2025-09-09 14:19:42,109 - INFO - John ordered Sandwich from Food
+2025-09-09 14:19:46,417 - DEBUG - John selected menu option: 2
+2025-09-09 14:19:47,934 - INFO - John ordered Coffee from Beverages
+2025-09-09 14:19:58,737 - DEBUG - John selected menu option: 5
+2025-09-09 14:19:58,737 - INFO - John logged out.
+2025-09-09 14:20:08,158 - ERROR - Invalid option on front page!
+2025-09-09 14:20:31,720 - INFO - Customer John logged in!
+2025-09-09 14:20:32,841 - DEBUG - John selected menu option: 1
+2025-09-09 14:25:43,621 - INFO - John ordered Salad from Food
+2025-09-09 14:25:45,203 - DEBUG - John selected menu option: 5
+2025-09-09 14:25:45,203 - INFO - John logged out.
+2025-09-09 14:25:46,600 - INFO - Program exited.
+2025-09-09 14:26:29,219 - INFO - Customer John logged in!
+2025-09-09 14:26:30,266 - DEBUG - John selected menu option: 1
+2025-09-09 14:26:50,240 - INFO - John ordered {'name': 'Cheeseburger', 'category': 'Main', 'price': 7.0} from Food
+2025-09-09 14:26:53,130 - DEBUG - John selected menu option: 2
+2025-09-09 14:26:54,979 - INFO - John ordered {'name': 'Cappuccino', 'price': 3.5} from Beverages
+2025-09-09 14:32:41,161 - DEBUG - John selected menu option: clear
+2025-09-09 14:32:41,161 - ERROR - Invalid menu choice!
+2025-09-09 14:32:43,237 - DEBUG - John selected menu option: 5
+2025-09-09 14:32:43,237 - INFO - John logged out.
+2025-09-09 14:32:44,890 - INFO - Program exited.
+2025-09-09 15:23:07,526 - ERROR - Invalid option on front page!
+2025-09-09 15:23:09,147 - INFO - Program exited.

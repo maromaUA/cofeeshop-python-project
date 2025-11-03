@@ -1,0 +1,133 @@
+2025-09-09 14:33:09,455 - INFO - Added 2 x Sandwich (ˆ10) to cart
+2025-09-09 14:33:17,755 - INFO - Added 1 x Muffins (ˆ3) to cart
+2025-09-09 14:33:41,330 - INFO - Customer John logged in!
+2025-09-09 14:33:53,254 - INFO - Order ORD20250909143353 placed successfully for John - Total ˆ13
+2025-09-09 14:40:51,151 - INFO - Program exited.
+2025-09-09 15:04:15,397 - INFO - Added 2 x Cheeseburger (ˆ14.0) to cart
+2025-09-09 15:04:21,322 - INFO - Added 2 x Cofee (ˆ6) to cart
+2025-09-09 15:05:05,750 - INFO - Customer Rmn registered successfully!
+2025-09-09 15:05:15,480 - INFO - Order ORD20250909150515 placed successfully for Rmn - Total ˆ20.0
+2025-09-09 15:09:25,265 - INFO - Program exited.
+2025-09-09 15:14:16,950 - INFO - Added 3 x Pasta (ˆ16.5) to cart
+2025-09-09 15:14:27,718 - INFO - Customer Rmn logged in!
+2025-09-09 15:14:31,455 - INFO - Order ORD20250909151431 placed successfully for Rmn - Total ˆ16.5
+2025-09-09 15:22:04,265 - INFO - Program exited.
+2025-09-09 15:54:37,174 - INFO - Program exited.
+2025-09-09 15:54:56,792 - INFO - Customer admin1@gmail.com logged in!
+2025-09-09 15:56:22,796 - INFO - Program exited.
+2025-09-09 15:56:35,427 - INFO - Customer admin1@gmail.com logged in!
+2025-09-09 22:38:12,845 - INFO - Program exited.
+2025-09-09 22:38:43,064 - INFO - Customer admin1@gmail.com logged in!
+2025-09-09 22:40:30,871 - INFO - Program exited.
+2025-09-09 22:40:45,310 - INFO - Customer admin1@gmail.com logged in!
+2025-09-09 22:46:32,875 - INFO - Customer admin1@gmail.com logged in!
+2025-09-09 22:47:41,875 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 22:47:58,299 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 22:54:55,080 - INFO - Program exited.
+2025-09-09 22:55:17,282 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 22:57:37,928 - ERROR - Invalid option on front page!
+2025-09-09 22:57:40,201 - INFO - Program exited.
+2025-09-09 22:57:53,909 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:00:05,833 - ERROR - Invalid option on front page!
+2025-09-09 23:00:06,669 - ERROR - Invalid option on front page!
+2025-09-09 23:00:08,200 - INFO - Program exited.
+2025-09-09 23:00:20,933 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:17:21,183 - INFO - Program exited.
+2025-09-09 23:17:30,608 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:20:29,892 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:30:04,600 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:31:04,329 - INFO - Program exited.
+2025-09-09 23:31:18,575 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:32:11,586 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:37:35,900 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:40:01,189 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:47:40,171 - INFO - Program exited.
+2025-09-09 23:47:55,683 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:49:29,557 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:51:33,815 - INFO - Program exited.
+2025-09-09 23:51:52,333 - INFO - Employee admin1@gmail.com logged in!
+2025-09-09 23:53:27,721 - INFO - Program exited.
+2025-09-09 23:54:19,552 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 00:00:58,795 - INFO - Program exited.
+2025-09-10 00:01:25,305 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 00:02:34,916 - INFO - Program exited.
+2025-09-10 00:02:55,588 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 00:03:10,492 - INFO - Program exited.
+2025-09-10 00:03:58,709 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 00:04:28,555 - INFO - Program exited.
+2025-09-10 00:20:03,916 - INFO - Added 3 x Pasta (ˆ16.5) to cart
+2025-09-10 00:20:26,044 - INFO - Customer Jeremy registered successfully!
+2025-09-10 00:20:31,095 - INFO - Order ORD20250910002031 placed successfully for Jeremy - Total ˆ16.5
+2025-09-10 00:23:09,958 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 00:23:53,786 - INFO - Program exited.
+2025-09-10 09:18:42,695 - ERROR - Invalid option on front page!
+2025-09-10 09:19:00,225 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 09:21:11,372 - INFO - Program exited.
+2025-09-10 09:21:57,247 - INFO - Added 2 x Pasta (ˆ11.0) to cart
+2025-09-10 09:22:02,689 - INFO - Added 1 x Cheesecake (ˆ4) to cart
+2025-09-10 09:22:19,553 - INFO - Customer John logged in!
+2025-09-10 09:22:31,799 - INFO - Order ORD20250910092231 placed successfully for John - Total ˆ15.0
+2025-09-10 09:22:55,385 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 09:23:46,957 - INFO - Program exited.
+2025-09-10 09:30:29,447 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 09:31:02,213 - INFO - Added 3 x Tea (ˆ6) to cart
+2025-09-10 09:31:09,346 - INFO - Added 1 x Harry Potter (ˆ15) to cart
+2025-09-10 09:31:28,968 - INFO - Customer John registered successfully!
+2025-09-10 09:31:44,213 - INFO - Order ORD20250910093144 placed successfully for John - Total ˆ21
+2025-09-10 09:37:43,900 - INFO - Program exited.
+2025-09-10 10:15:17,214 - INFO - Added 2 x Cheeseburger (ˆ14.0) to cart
+2025-09-10 10:15:21,936 - INFO - Added 2 x Tea (ˆ4) to cart
+2025-09-10 10:31:19,162 - INFO - Customer Test registered successfully!
+2025-09-10 10:31:23,900 - INFO - Order ORD20250910103123 placed successfully for Test - Total ˆ18.0
+2025-09-10 10:34:27,013 - INFO - Program exited.
+2025-09-10 10:35:46,735 - INFO - Added 2 x Pasta (ˆ11.0) to cart
+2025-09-10 10:36:50,434 - INFO - Customer Test registered successfully!
+2025-09-10 10:36:54,679 - INFO - Order ORD20250910103654 placed successfully for Test - Total ˆ11.0
+2025-09-10 10:37:28,390 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 10:38:15,076 - INFO - Program exited.
+2025-09-10 11:01:26,391 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:01:33,636 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:01:38,787 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:03:21,676 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:03:25,949 - ERROR - Cart is empty. Nothing to checkout.
+2025-09-10 11:03:32,737 - INFO - Program exited.
+2025-09-10 11:04:00,089 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:04:49,405 - ERROR - Cart is empty. Nothing to checkout.
+2025-09-10 11:05:04,484 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:05:06,233 - ERROR - Cart is empty. Nothing to checkout.
+2025-09-10 11:05:07,245 - INFO - Program exited.
+2025-09-10 11:05:40,376 - DEBUG - No valid item selected, returning to menu.
+2025-09-10 11:07:06,296 - ERROR - Cart is empty. Nothing to checkout.
+2025-09-10 11:07:07,505 - INFO - Program exited.
+2025-09-10 11:07:32,620 - INFO - Added 1 x The Great Gatsby (ˆ13) to cart
+2025-09-10 11:07:38,500 - INFO - Added 1 x Cofee (ˆ3) to cart
+2025-09-10 11:09:07,960 - INFO - Customer John registered successfully!
+2025-09-10 11:09:12,818 - INFO - Order ORD20250910110912 placed successfully for John - Total ˆ16
+2025-09-10 11:09:20,920 - INFO - Program exited.
+2025-09-10 11:26:43,144 - INFO - Added 2 x Cheeseburger (ˆ14.0) to cart
+2025-09-10 11:28:02,085 - INFO - Customer owen registered successfully!
+2025-09-10 11:28:06,388 - INFO - Order ORD20250910112806 placed successfully for owen - Total ˆ14.0
+2025-09-10 11:29:21,983 - INFO - Program exited.
+2025-09-10 11:49:31,714 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 11:50:03,924 - INFO - Program exited.
+2025-09-10 12:14:23,583 - INFO - Added 3 x Cheeseburger (ˆ21.0) to cart
+2025-09-10 12:14:34,440 - INFO - Added 2 x 1984 (ˆ24) to cart
+2025-09-10 12:15:05,759 - INFO - Customer GuinessLover registered successfully!
+2025-09-10 12:15:12,005 - INFO - Order ORD20250910121512 placed successfully for GuinessLover - Total ˆ45.0
+2025-09-10 12:15:38,384 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 12:16:27,424 - INFO - Program exited.
+2025-09-10 12:16:44,965 - INFO - Employee admin1@gmail.com logged in!
+2025-09-10 12:17:11,319 - INFO - Program exited.
+2025-11-02 20:24:15,622 - INFO - Added 2 x Pasta (ˆ11.0) to cart
+2025-11-02 20:24:22,345 - INFO - Added 1 x Muffins (ˆ3) to cart
+2025-11-02 20:24:32,679 - INFO - Added 3 x Cofee (ˆ9) to cart
+2025-11-02 20:24:50,568 - ERROR - Registration failed. Checkout aborted.
+2025-11-02 20:25:09,998 - ERROR - Invalid quantity. Defaulting to 1.
+2025-11-02 20:25:09,998 - INFO - Added 1 x Tea (ˆ2) to cart
+2025-11-02 20:25:10,854 - ERROR - Invalid input!
+2025-11-02 20:25:23,152 - INFO - Customer rr registered successfully!
+2025-11-02 20:25:27,565 - INFO - Order ORD20251102202527 placed successfully for rr - Total ˆ2
+2025-11-02 20:32:37,865 - INFO - Added 3 x Juice (ˆ12) to cart
+2025-11-02 20:32:50,649 - INFO - Customer fff registered successfully!
+2025-11-02 20:32:54,368 - INFO - Order ORD20251102203254 placed successfully for fff - Total ˆ12
+2025-11-02 20:33:18,927 - INFO - Program exited.

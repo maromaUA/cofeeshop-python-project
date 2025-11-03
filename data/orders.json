@@ -1,0 +1,318 @@
+[
+    {
+        "order_id": "ORD20250909143353",
+        "customer_email": "test4@gmail.com",
+        "customer_name": "John",
+        "items": [
+            {
+                "category": "Food",
+                "item": "Sandwich",
+                "price": 5,
+                "quantity": 2,
+                "subtotal": 10,
+                "desc": "Freshly made sandwich with veggies and cheese"
+            },
+            {
+                "category": "Cafe Specials",
+                "item": "Muffins",
+                "price": 3,
+                "quantity": 1,
+                "subtotal": 3,
+                "desc": "Soft chocolate chip muffins"
+            }
+        ],
+        "address": "fdfdf",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 13,
+        "timestamp": "2025-09-09T14:33:53.253272"
+    },
+    {
+        "order_id": "ORD20250909150515",
+        "customer_email": "test2@mail.com",
+        "customer_name": "Rmn",
+        "items": [
+            {
+                "category": "Food:",
+                "item": "Cheeseburger",
+                "price": 7.0,
+                "quantity": 2,
+                "subtotal": 14.0,
+                "desc": "Freshly made sandwich with veggies and cheese"
+            },
+            {
+                "category": "Beverages",
+                "item": "Cofee",
+                "price": 3,
+                "quantity": 2,
+                "subtotal": 6,
+                "desc": "Hot brewed coffee"
+            }
+        ],
+        "address": "Rmn",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 4.77,
+        "timestamp": "2025-09-09T15:05:15.479177"
+    },
+    {
+        "order_id": "ORD20250909151431",
+        "customer_email": "test2@mail.com",
+        "customer_name": "Rmn",
+        "items": [
+            {
+                "category": "Food:",
+                "item": "Pasta",
+                "price": 5.5,
+                "quantity": 3,
+                "subtotal": 16.5,
+                "desc": "Italian pasta with rich tomato sauce"
+            }
+        ],
+        "address": "111111",
+        "payment": "",
+        "notes": "",
+        "total_amount": 16.5,
+        "timestamp": "2025-09-09T15:14:31.453814"
+    },
+    {
+        "order_id": "ORD20250910002031",
+        "customer_email": "test@gmail.com",
+        "customer_name": "Jeremy",
+        "items": [
+            {
+                "category": "Food:",
+                "item": "Pasta",
+                "price": 5.5,
+                "quantity": 3,
+                "subtotal": 16.5,
+                "desc": "Italian pasta with rich tomato sauce"
+            }
+        ],
+        "address": "Jeremy",
+        "payment": "",
+        "notes": "",
+        "total_amount": 12.38,
+        "timestamp": "2025-09-10T00:20:31.090789"
+    },
+    {
+        "order_id": "ORD20250910092231",
+        "customer_email": "test4@gmail.com",
+        "customer_name": "John",
+        "items": [
+            {
+                "category": "Food:",
+                "item": "Pasta",
+                "price": 5.5,
+                "quantity": 2,
+                "subtotal": 11.0,
+                "desc": "Italian pasta with rich tomato sauce"
+            },
+            {
+                "category": "Cafe Specials",
+                "item": "Cheesecake",
+                "price": 4,
+                "quantity": 1,
+                "subtotal": 4,
+                "desc": "Creamy baked cheesecake with berries"
+            }
+        ],
+        "address": "1",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 10.12,
+        "timestamp": "2025-09-10T09:22:31.796307"
+    },
+    {
+        "order_id": "ORD20250910093144",
+        "customer_email": "john@gmail.com",
+        "customer_name": "John",
+        "items": [
+            {
+                "category": "Beverages",
+                "item": "Tea",
+                "price": 2,
+                "quantity": 3,
+                "subtotal": 6,
+                "desc": "Refreshing green tea"
+            },
+            {
+                "category": "Books",
+                "item": "Harry Potter",
+                "price": 15,
+                "quantity": 1,
+                "subtotal": 15,
+                "desc": "Magical fantasy novel by J.K. Rowling"
+            }
+        ],
+        "address": "",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 21,
+        "timestamp": "2025-09-10T09:31:44.210755"
+    },
+    {
+        "order_id": "ORD20250910103123",
+        "customer_email": "test100@gmail.com",
+        "customer_name": "Test",
+        "items": [
+            {
+                "category": "Food:",
+                "item": "Cheeseburger",
+                "price": 7.0,
+                "quantity": 2,
+                "subtotal": 14.0,
+                "desc": "Freshly made sandwich with veggies and cheese"
+            },
+            {
+                "category": "Beverages",
+                "item": "Tea",
+                "price": 2,
+                "quantity": 2,
+                "subtotal": 4,
+                "desc": "Refreshing green tea"
+            }
+        ],
+        "address": "",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 18.0,
+        "timestamp": "2025-09-10T10:31:23.899468"
+    },
+    {
+        "order_id": "ORD20250910103654",
+        "customer_email": "test111@gmail.com",
+        "customer_name": "Test",
+        "items": [
+            {
+                "category": "Food:",
+                "item": "Pasta",
+                "price": 5.5,
+                "quantity": 2,
+                "subtotal": 11.0,
+                "desc": "Italian pasta with rich tomato sauce"
+            }
+        ],
+        "address": "",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 9.9,
+        "timestamp": "2025-09-10T10:36:54.675671"
+    },
+    {
+        "order_id": "ORD20250910110912",
+        "customer_email": "tester1@gmail.com",
+        "customer_name": "John",
+        "items": [
+            {
+                "category": "Books",
+                "item": "The Great Gatsby",
+                "price": 13,
+                "quantity": 1,
+                "subtotal": 13,
+                "desc": "F. Scott Fitzgerald\u2019s tale of love and the American Dream"
+            },
+            {
+                "category": "Beverages",
+                "item": "Cofee",
+                "price": 3,
+                "quantity": 1,
+                "subtotal": 3,
+                "desc": "Hot brewed coffee"
+            }
+        ],
+        "address": "",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 16,
+        "timestamp": "2025-09-10T11:09:12.816401"
+    },
+    {
+        "order_id": "ORD20250910112806",
+        "customer_email": "test11111@gmail.com",
+        "customer_name": "owen",
+        "items": [
+            {
+                "category": "Food",
+                "item": "Cheeseburger",
+                "price": 7.0,
+                "quantity": 2,
+                "subtotal": 14.0,
+                "desc": "Freshly made sandwich with veggies and cheese"
+            }
+        ],
+        "address": "",
+        "payment": "",
+        "notes": "",
+        "total_amount": 12.6,
+        "timestamp": "2025-09-10T11:28:06.386763"
+    },
+    {
+        "order_id": "ORD20250910121512",
+        "customer_email": "guiness@gmail.com",
+        "customer_name": "GuinessLover",
+        "items": [
+            {
+                "category": "Food",
+                "item": "Cheeseburger",
+                "price": 7.0,
+                "quantity": 3,
+                "subtotal": 21.0,
+                "desc": "Freshly made sandwich with veggies and cheese"
+            },
+            {
+                "category": "Books",
+                "item": "1984",
+                "price": 12,
+                "quantity": 2,
+                "subtotal": 24,
+                "desc": "George Orwell\u2019s dystopian classic"
+            }
+        ],
+        "address": "",
+        "payment": "Cash",
+        "notes": "",
+        "total_amount": 36.0,
+        "timestamp": "2025-09-10T12:15:12.004297"
+    },
+    {
+        "order_id": "ORD20251102202527",
+        "customer_email": "fff@gmail.com",
+        "customer_name": "rr",
+        "items": [
+            {
+                "category": "Beverages",
+                "item": "Tea",
+                "price": 2,
+                "quantity": 1,
+                "subtotal": 2,
+                "desc": "Refreshing green tea"
+            }
+        ],
+        "address": "rr",
+        "payment": "R",
+        "notes": "r",
+        "total_amount": 2,
+        "timestamp": "2025-11-02T20:25:27.561800"
+    },
+    {
+        "order_id": "ORD20251102203254",
+        "customer_email": "ff@gmail.com",
+        "customer_name": "fff",
+        "items": [
+            {
+                "category": "Beverages",
+                "item": "Juice",
+                "price": 4,
+                "quantity": 3,
+                "subtotal": 12,
+                "desc": "Fresh fruit juice"
+            }
+        ],
+        "address": "fdf",
+        "payment": "Df",
+        "notes": "df",
+        "total_amount": 12,
+        "timestamp": "2025-11-02T20:32:54.368151"
+    }
+]
